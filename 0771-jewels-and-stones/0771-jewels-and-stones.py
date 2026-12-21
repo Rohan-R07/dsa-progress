@@ -5,8 +5,8 @@ class Solution:
         
         freq = Counter(stones)
         count = 0
-        for i in jewels:
-            if i in freq:
-                count += freq[i]
+        for char in jewels:
+            if char in freq:
+                count += freq[char]
 
         return count
